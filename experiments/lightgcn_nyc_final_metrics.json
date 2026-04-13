@@ -1,0 +1,21 @@
+{
+  "model_name": "LightGCN",
+  "dataset_name": "NYC",
+  "prediction_type": "retrieval",
+  "num_users": 1047,
+  "num_items": 4937,
+  "num_test_users": 416,
+  "embedding_dim": 64,
+  "n_layers": 3,
+  "metrics": {
+    "Acc@1": 0.09134615384615384,
+    "Acc@5": 0.39663461538461536,
+    "Acc@10": 0.5745192307692307,
+    "Acc@20": 0.65625,
+    "MRR": 0.2295643480170302,
+    "NDCG@5": 0.3103297338935358,
+    "NDCG@10": 0.42801879420702715,
+    "NDCG@20": 0.5096289594694416,
+    "ValidRatio": 1.0
+  }
+}

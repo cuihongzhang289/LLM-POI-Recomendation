@@ -1,0 +1,1 @@
+torch>=2.0.0\npandas>=1.5.0\nnumpy>=1.24.0\nscipy>=1.10.0\nscikit-learn>=1.0.0\ntqdm>=4.65.0\ntensorboardX>=2.5.0

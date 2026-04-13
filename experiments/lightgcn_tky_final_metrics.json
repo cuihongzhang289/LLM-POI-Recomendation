@@ -1,0 +1,21 @@
+{
+  "model_name": "LightGCN",
+  "dataset_name": "TKY",
+  "prediction_type": "retrieval",
+  "num_users": 2281,
+  "num_items": 7821,
+  "num_test_users": 1663,
+  "embedding_dim": 64,
+  "n_layers": 3,
+  "metrics": {
+    "Acc@1": 0.0974143114852676,
+    "Acc@5": 0.28683102826217677,
+    "Acc@10": 0.40829825616355986,
+    "Acc@20": 0.4954900781719784,
+    "MRR": 0.18501386920503404,
+    "NDCG@5": 0.22543405581113082,
+    "NDCG@10": 0.2923739190948732,
+    "NDCG@20": 0.3414468172289921,
+    "ValidRatio": 1.0
+  }
+}

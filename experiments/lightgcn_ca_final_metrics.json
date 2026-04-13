@@ -1,0 +1,21 @@
+{
+  "model_name": "LightGCN",
+  "dataset_name": "CA",
+  "prediction_type": "retrieval",
+  "num_users": 3951,
+  "num_items": 9670,
+  "num_test_users": 998,
+  "embedding_dim": 64,
+  "n_layers": 3,
+  "metrics": {
+    "Acc@1": 0.0,
+    "Acc@5": 0.002004008016032064,
+    "Acc@10": 0.00501002004008016,
+    "Acc@20": 0.008016032064128256,
+    "MRR": 0.0011337461443555986,
+    "NDCG@5": 0.0008886300673692801,
+    "NDCG@10": 0.0018548255452297921,
+    "NDCG@20": 0.003135143995485559,
+    "ValidRatio": 1.0
+  }
+}
